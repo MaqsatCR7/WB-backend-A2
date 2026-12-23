@@ -1,4 +1,4 @@
-# Assignment 2: Personal Portfolio Management System (Express.js)
+# Assignment 2: Personal Portfolio Management System Express.js
 
 **Name:** Maksat Nauanuly  
 **Group:** SE-2512  
